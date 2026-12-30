@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Satyabrat Behera</title>
+<meta name="claude:search" content="A personal academic website for a physicist working on 2D materials, nonlinear optics and quantum light. It has an about section, research projects illustrated with 3D renders of an optical setup and a device, a publication list, experience, skills and contact links. Clean white page with deep teal bands and gold accents, like a researcher homepage or online CV.">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0c1516);--ink:light-dark(#121a1b,#e9f0f0);--mut:light-dark(#4f5b5c,#a8b6b7);--teal:light-dark(#0d5c5e,#0f3d3f);--tealink:#ffffff;--gold:#f2b705;--line:light-dark(#dfe6e6,#24393a);--card:light-dark(#f4f8f8,#122223)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Arial,Helvetica,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Arial,Helvetica,sans-serif;line-height:1.08;margin:0}
+h2{font-size:clamp(28px,3.4vw,40px);font-weight:600;margin-bottom:24px}
+h3{font-size:20px;font-weight:600}
+a{color:inherit}
+img{max-width:100%;height:auto;display:block}
+.band{padding-block:clamp(36px,5vw,72px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1200px;margin:0 auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:20px;padding:12px max(5vw,16px);max-width:none}
+nav b{font-family:Arial,Helvetica,sans-serif;font-size:18px;margin-right:auto;white-space:nowrap}
+nav .scroll{display:flex;gap:18px;overflow-x:auto;scrollbar-width:none}
+nav .scroll a{flex:none;text-decoration:none;color:var(--mut);font-size:15px;padding:10px 0}
+nav .scroll a:hover,nav .scroll a:focus-visible{color:var(--ink)}
+</style>
+<nav><div class="wrap"><b>S. Behera</b><div class="scroll">
+<a href="#about">About</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
+</div></div></nav>
+
+<style>
+.hero{background:var(--teal);color:var(--tealink);padding:0}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr);align-items:center;gap:clamp(20px,4vw,56px);padding:clamp(32px,5vw,72px) max(5vw,16px)}
+.hero h1{font-size:clamp(38px,5vw,56px);font-weight:600}
+.hero .role{font-size:clamp(18px,2vw,21px);margin:14px 0 18px;opacity:.92}
+.hero p{max-width:44em;margin:0 0 22px;opacity:.9}
+.hero .pic{background:#fff;border-radius:14px;padding:clamp(10px,2vw,22px);box-shadow:0 20px 50px rgba(0,0,0,.25)}
+.hero .pic figcaption{color:#4f5b5c;font-size:13px;margin-top:6px}
+.links{display:flex;flex-wrap:wrap;gap:10px}
+.links a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:22px;border:1.5px solid rgba(255,255,255,.55);text-decoration:none;font-weight:500;font-size:15px}
+.links a.main{background:var(--gold);border-color:var(--gold);color:#1a1400}
+.links a:hover,.links a:focus-visible{border-color:#fff}
+@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="hero" id="about"><div class="wrap">
+<div>
+<h1>Satyabrat Behera, Ph.D.</h1>
+<div class="role">Postdoctoral Research Associate, Department of Physics, UNIST, Ulsan, South Korea</div>
+<p>I am Satyabrat Behera, a Postdoctoral Research Associate at UNIST, South Korea, specializing in two-dimensional materials and quantum photonics. I develop electrically tunable devices to investigate and control light–matter interactions, including single-photon emission, nonlinear optical processes, and photon-pair generation. My research aims to advance the development of controllable quantum light sources for future photonic technologies.</p>
+<div class="links">
+<a class="main" href="mailto:satyabratbbs@gmail.com">satyabratbbs@gmail.com</a>
+<a href="https://scholar.google.com/citations?hl=en&amp;user=T0r6ugkAAAAJ">Google Scholar</a>
+<a href="https://orcid.org/0009-0008-1916-9267">ORCID</a>
+<a href="https://www.linkedin.com/in/satyabrat-behera-7176681b7/">LinkedIn</a>
+</div>
+</div>
+
+</div></header>
+
+
+<style>
+.proj{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:center;padding-block:28px;border-top:1px solid var(--line)}
+.proj:first-of-type{border-top:0}
+.proj .tag{display:inline-block;font-size:16px;font-weight:700;color:#1a1400;background:var(--gold);border-radius:16px;padding:6px 14px;margin-bottom:12px}
+.proj h3{font-size:clamp(20px,2.2vw,26px);margin-bottom:12px}
+.proj ul{margin:0;padding-left:1.1em;color:var(--mut)}
+.proj li{margin:6px 0}
+.proj li b{color:var(--ink);font-weight:600}
+.proj figure{margin:0;background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px}
+.proj figcaption{font-size:13px;color:#4f5b5c;margin-top:6px}
+.noimg{background:var(--card);border-radius:12px;padding:22px}
+.noimg p{margin:0;color:var(--mut)}
+.fig img{width:100%;height:auto;background:#fff;border-radius:6px;padding:8px;margin-bottom:16px}
+.cover img{width:min(100%,320px);height:auto;border-radius:6px;box-shadow:0 10px 28px rgba(0,0,0,.25);margin-bottom:16px}
+.noimg b{display:block;font-family:Arial,Helvetica,sans-serif;font-size:20px;color:var(--ink);margin-bottom:6px}
+@media(max-width:820px){.proj{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="research"><div class="wrap">
+<h2>Research</h2>
+
+<article class="proj">
+<div>
+<span class="tag">Current · Postdoc, 2026–</span>
+<h3>Decoupling classical and quantum nonlinear responses <i>via</i> electrostatic gating in van der Waals NbOCl₂ crystals</h3>
+<ul>
+<li>Voltage-dependent <b>second-harmonic generation (SHG)</b> and <b>spontaneous parametric down-conversion (SPDC)</b> measurements of few-layer NbOCl₂.</li>
+<li>Demonstrated electrical control of the SHG signal with a modulation depth of <b>about 90%</b>.</li>
+</ul>
+</div>
+<figure><img src="nbocl2.jpg" alt="Gated NbOCl2/h-BN device under laser excitation emitting photon pairs (E_z = 0 and E_z ≠ 0), with a gate-voltage sweep map of emission versus photon energy and the coincidence-to-accidental ratio (CAR) versus gate voltage for 4 consecutive sweeps" width="1600" height="907" loading="lazy"><figcaption>Gate-tunable photon-pair emission from NbOCl₂: device schematic, emission versus gate voltage for NbOCl₂ (18.5 nm)/h-BN/Al₂O₃, and coincidence-to-accidental ratio (CAR) versus gate voltage for 4 consecutive sweeps</figcaption></figure>
+</article>
+
+<article class="proj">
+<div>
+<span class="tag">Ph.D. · 2020–2026</span>
+<h3>Generation and electrical modulation of single-photon emitters in WSe₂</h3>
+<ul>
+<li>Designed and fabricated devices by lithography, metallization and atomic layer deposition, with exfoliation and dry transfer of 2D materials.</li>
+<li>Measured voltage-dependent photoluminescence and second-order correlation <i>g</i>⁽²⁾(τ) of single-photon emitters.</li>
+<li>Showed <b>electrical control of WSe₂ emitters with higher single-photon purity and negligible Stark shift</b>.</li>
+<li>Modelled the d.c. electric-field distribution of the device in COMSOL Multiphysics 6.1.</li>
+<li>Led the manuscript and figures, and designed the art chosen for the <b>front cover of Nano Letters</b>.</li>
+</ul>
+</div>
+<div class="noimg cover"><img src="cover.jpg" alt="Nano Letters cover, May 20, 2026, Volume 26, Number 19: glowing single-photon emitters above silicon nanopyramids on a black background" width="640" height="851" loading="lazy"><b>Nano Letters 2026, 26, 6243–6250</b><p>Electrical Control of Single Photon Emitters in WSe₂ on a Si Nanopyramid Array with a Negligible Stark Effect. Featured as front cover art (Volume 26, Issue 19, May 20, 2026).</p></div>
+</article>
+
+<article class="proj">
+<div>
+<span class="tag">Ph.D. · 2020–2026</span>
+<h3>Modulating surface-enhanced Raman scattering of monolayer MoS₂ on a flexible nanotip</h3>
+<ul>
+<li>Prepared monolayer MoS₂ by mechanical exfoliation and deterministic dry transfer onto flexible Ag-nanotip/PET substrates.</li>
+<li>Used Raman spectroscopy to separate <b>strain- and plasmon-induced modulation</b> of the SERS response.</li>
+<li>Analyzed peak shifts and intensity changes to weigh substrate deformation against plasmonic field enhancement.</li>
+</ul>
+</div>
+<div class="noimg fig"><img src="sers.png" alt="MoS₂ on a flexible Ag-nanotip/PET substrate bent inward (−1.57%), flat and outward (+1.57%): Raman spectra on PET and on the nanotip array, photos of the bent substrate, and simulated |E/E₀| field maps of the nanogaps" width="824" height="620" loading="lazy"><b>Biosensors 2024, 14, 619</b><p>Active Surface-Enhanced Raman Scattering Platform Based on a 2D Material–Flexible Nanotip Array.</p></div>
+</article>
+
+</div></section>
+
+<style>
+.pubs{background:var(--card)}
+.pubs ol{margin:0;padding:0;list-style:none;counter-reset:p}
+.pubs li{counter-increment:p;display:grid;grid-template-columns:2.2em minmax(0,1fr);gap:8px;padding:16px 0;border-top:1px solid var(--line)}
+.pubs li::before{content:counter(p);font-family:Arial,Helvetica,sans-serif;font-size:20px;color:var(--mut)}
+.pubs .t{font-weight:600;display:block;margin-bottom:4px}
+.pubs .a{color:var(--mut);font-size:15px}
+.pubs .j{font-size:15px}
+.pubs .f{display:inline-block;font-size:12px;font-weight:600;background:var(--gold);color:#1a1400;border-radius:10px;padding:1px 8px;margin-left:6px;vertical-align:2px}
+.pubs h3{margin:28px 0 4px;font-size:18px}
+.pubs .note{font-size:14px;color:var(--mut);margin-top:12px}
+</style>
+<section class="band pubs" id="publications"><div class="wrap">
+<h2>Publications</h2>
+<h3>First author</h3>
+<ol id="first"></ol>
+<h3>Co-author</h3>
+<ol id="co" start="4"></ol>
+<p class="note">† Equal contribution. * Corresponding author. Full list on <a href="https://scholar.google.com/citations?hl=en&amp;user=T0r6ugkAAAAJ">Google Scholar</a>.</p>
+</div></section>
+
+<style>
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px)}
+.tl{margin:0;padding:0;list-style:none}
+.tl li{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:12px;padding:14px 0;border-top:1px solid var(--line)}
+.tl .d{color:var(--mut);font-size:15px}
+.tl b{display:block}
+.tl span{color:var(--mut);font-size:15px}
+@media(max-width:820px){.two{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="experience"><div class="wrap two">
+<div>
+<h2>Experience</h2>
+<ul class="tl">
+<li><div class="d">Sep 2026 – now</div><div><b>Postdoctoral Research Associate</b><span>UNIST, Ulsan, South Korea</span></div></li>
+<li><div class="d">2021 – 2025</div><div><b>Teaching Assistant, General Physics Laboratory</b><span>UNIST: teaching and grading for first-year undergraduates</span></div></li>
+<li><div class="d">2018 – 2020</div><div><b>Teaching Assistant, Physics Laboratory</b><span>IIT Kharagpur: teaching and grading for first-year undergraduates</span></div></li>
+</ul>
+</div>
+<div>
+<h2>Education</h2>
+<ul class="tl">
+<li><div class="d">2026</div><div><b>Ph.D., Physics</b><span>Ulsan National Institute of Science and Technology (UNIST)</span></div></li>
+<li><div class="d">2020</div><div><b>M.Tech., Physics</b><span>Indian Institute of Technology, Kharagpur</span></div></li>
+<li><div class="d">2017</div><div><b>Integrated M.Sc., Physics</b><span>National Institute of Technology, Rourkela</span></div></li>
+</ul>
+</div>
+</div></section>
+
+<style>
+.skills{background:var(--teal);color:#fff}
+.skills .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,40px)}
+.skills h3{color:var(--gold);margin-bottom:10px}
+.skills ul{margin:0;padding-left:1.1em;opacity:.92}
+.skills li{margin:6px 0}
+@media(max-width:820px){.skills .grid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band skills" id="skills"><div class="wrap">
+<h2>Skills</h2>
+<div class="grid">
+<div><h3>Fabrication and electrical</h3><ul>
+<li>2D exfoliation (PDMS and gold-assisted) and deterministic transfer</li>
+<li>Electron-beam and photolithography</li>
+<li>Atomic layer deposition of dielectrics</li>
+<li>Wet and dry dielectric etching</li>
+<li>E-beam evaporation of metals</li>
+<li>Gate-dependent electrical characterization</li>
+</ul></div>
+<div><h3>Optics and spectroscopy</h3><ul>
+<li>Photoluminescence and Raman spectroscopy</li>
+<li>Second-harmonic generation spectroscopy</li>
+<li>Second-order correlation (<i>g</i>⁽²⁾) measurements</li>
+<li>SPDC coincidence counting</li>
+</ul></div>
+<div><h3>Analysis and software</h3><ul>
+<li>COMSOL Multiphysics 6.1</li>
+<li>MATLAB, LabVIEW</li>
+<li>OriginPro, AutoCAD</li>
+<li>Scientific illustration and 3D figures (journal cover art)</li>
+</ul></div>
+</div>
+</div></section>
+
+<style>
+.talks .tl li{grid-template-columns:5.5em minmax(0,1fr)}
+</style>
+<section class="band talks"><div class="wrap two">
+<div>
+<h2>Presentations</h2>
+<ul class="tl">
+<li><div class="d">Oral<br>2026</div><div><b>Nano Korea 2026</b><span>24th International Nanotech Conference, KINTEX, South Korea. Electrical Control of Single Photon Emitters in WSe₂ on a Si Nanopyramid Array with a Negligible Stark Effect.</span></div></li>
+<li><div class="d">Poster<br>2025</div><div><b>ICAMD 2025</b><span>14th International Conference on Advanced Materials and Devices, Busan, South Korea. Electrical Control of Purified Single Photon Emitters in WSe₂ on Si Nanopyramid with Negligible Stark Effect.</span></div></li>
+</ul>
+</div>
+<div>
+<h2>Awards</h2>
+<ul class="tl">
+<li><div class="d">2018 – 2020</div><div><b>GATE Scholarship</b><span>Ministry of Education, Government of India, for M.Tech. studies at IIT Kharagpur</span></div></li>
+<li><div class="d">2012 – 2017</div><div><b>INSPIRE Scholarship for Higher Education (SHE)</b><span>Department of Science and Technology, Government of India; awarded to the top 10% of students in the basic sciences</span></div></li>
+</ul>
+</div>
+</div></section>
+
+<style>
+.contact{background:var(--teal);color:#fff;text-align:center}
+.contact p{margin:0 auto 22px;max-width:36em;opacity:.9}
+.contact .links{justify-content:center}
+.contact .mail{font-size:clamp(20px,2.6vw,28px);font-family:Arial,Helvetica,sans-serif;margin-bottom:22px;display:block}
+footer{padding:18px 16px;text-align:center;color:var(--mut);font-size:13px}
+</style>
+<section class="band contact" id="contact"><div class="wrap">
+<h2>Contact</h2>
+<p>Open to collaborations on 2D materials, nonlinear and quantum optics, and device physics.</p>
+<span class="mail">satyabratbbs@gmail.com</span>
+<div class="links">
+<a class="main" href="mailto:satyabratbbs@gmail.com">Email</a>
+<a href="https://scholar.google.com/citations?hl=en&amp;user=T0r6ugkAAAAJ">Google Scholar</a>
+<a href="https://orcid.org/0009-0008-1916-9267">ORCID</a>
+<a href="https://www.linkedin.com/in/satyabrat-behera-7176681b7/">LinkedIn</a>
+</div>
+</div></section>
+<footer>© 2026 Satyabrat Behera · Department of Physics, UNIST, Ulsan, South Korea · References available on request</footer>
+
+<script>
+{
+const me = 'Satyabrat Behera';
+const first = [
+  {t:'Electrical Control of Single Photon Emitters in WSe₂ on a Si Nanopyramid Array with a Negligible Stark Effect',
+   a:'Satyabrat Behera†, Jong Sung Moon†, Kirlie Iulius Figuera Michal, Jaesung Heo, Jaehyun Lee, Joon-Mo Yang, Je-Hyung Kim*, Seon Namgung*',
+   j:'Nano Letters 2026, 26, 6243–6250', f:'Front cover'},
+  {t:'Active Surface-Enhanced Raman Scattering Platform Based on a 2D Material–Flexible Nanotip Array',
+   a:'Y. B. Kim†, S. Behera†, D. Lee, S. Namgung, K.-D. Park, D.-S. Kim, B. Das*',
+   j:'Biosensors 2024, 14, 619'},
+  {t:'Plasmon-enhanced photoluminescence beyond conventional strain engineering in monolayer MoS₂ [Invited]',
+   a:'Sobhagyam Sharma†, Satyabrat Behera†, Joonyoung Kim, Arunkumar Alagurasu, Seon Namgung*, Hyeong Ryeol Park*',
+   j:'Optical Materials Express 2026, 16, 3880–3896', f:'Invited'}
+];
+const co = [
+  {t:'Reconfigurable second-harmonic generation via plasmonic nanoslits counteracting strain-induced suppression in monolayer MoS₂',
+   a:'Sobhagyam Sharma, Satyabrat Behera, Byung Hee Son, Gangseon Ji, Daehwan Park, Arunkumar Alagurasu, Mahsa H. Moghaddam, Dai-Sik Kim, Seon Namgung, Yeong Hwan Ahn, Hyeong-Ryeol Park*',
+   j:'Science Advances 2026, 12, eaed4575'},
+  {t:'Epitaxial n-ZnO/MoS₂/p-GaN Heterostructure Light-Emitting Diodes',
+   a:'Imasda Rahmatulloh, Daryll J. C. Dalayoan, Asad Ali, Soobeom Shin, Anh T. D. Nguyen, Taenam Kwon, Satyabrat Behera, Jaehyun Lee, Heekyeong Kim, Hu Young Jeong, Seon Namgung, Gyu-Chul Yi, Kunook Chung*',
+   j:'Nano Letters 2026, 26, 6278–6286'},
+  {t:'Plasmonic nanogap grid arrays for tunable SERS enhancement and strain-induced shifts in 2D materials',
+   a:'Cheng Chen, Sunghwan Kim, Satyabrat Behera, Hwanhee Kim, Seon Namgung, Hyeong-Ryeol Park*, Dukhyung Lee*',
+   j:'Optics Express 2025, 33, 41833–41844'},
+  {t:'Large-Area Nanogap Platforms for Surface-Enhanced Raman Spectroscopy Toward Sensing Applications: Comparison Between Ag and Au',
+   a:'A. Alagurasu, S. Behera, J.-M. Yang, D.-S. Kim, S. Namgung*',
+   j:'Biosensors 2025, 15, 369'},
+  {t:'Nanoscale Etching of La₀.₇Sr₀.₃MnO₃ Without Etch Lag Using Chlorine Based Inductively Coupled Plasma',
+   a:'Nimphy Sarkar, Jaewoo Han, Daryll Joseph Chavez Dalayoan, Satyabrat Behera, Sang-Hyuk Lee, Cheng Chen, Dai-Sik Kim, Changhee Sohn, Seon Namgung*',
+   j:'Electronic Materials Letters 2023, 19, 384–390'}
+];
+const esc = s => s.replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const bold = a => esc(a).replace(/(Satyabrat Behera|S\. Behera)/g, '<b>$1</b>');
+const row = p => `<li><div><span class="t">${esc(p.t)}${p.f ? `<span class="f">${esc(p.f)}</span>` : ''}</span><div class="a">${bold(p.a)}</div><div class="j"><i>${esc(p.j)}</i></div></div></li>`;
+document.getElementById('first').innerHTML = first.map(row).join('');
+const coEl = document.getElementById('co');
+coEl.innerHTML = co.map(row).join('');
+coEl.style.counterReset = 'p 3';
+}
+</script>
+</body>
+</html>
