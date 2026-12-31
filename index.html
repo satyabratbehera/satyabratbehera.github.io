@@ -6,7 +6,7 @@
 <title>Satyabrat Behera</title>
 <meta name="claude:search" content="A personal academic website for a physicist working on 2D materials, nonlinear optics and quantum light. It has an about section, research projects illustrated with 3D renders of an optical setup and a device, a publication list, experience, skills and contact links. Clean white page with deep teal bands and gold accents, like a researcher homepage or online CV.">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0c1516);--ink:light-dark(#121a1b,#e9f0f0);--mut:light-dark(#4f5b5c,#a8b6b7);--teal:light-dark(#0d5c5e,#0f3d3f);--tealink:#ffffff;--gold:#f2b705;--line:light-dark(#dfe6e6,#24393a);--card:light-dark(#f4f8f8,#122223)}
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1117);--ink:light-dark(#14171a,#e6edf3);--mut:light-dark(#57606a,#9da7b3);--teal:light-dark(#24292f,#161b22);--tealink:#ffffff;--gold:#5cc8ff;--line:light-dark(#e1e5ea,#30363d);--card:light-dark(#f4f6f8,#161b22)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:72px}
@@ -37,7 +37,9 @@ nav .scroll a:hover,nav .scroll a:focus-visible{color:var(--ink)}
 
 <style>
 .hero{background:var(--teal);color:var(--tealink);padding:0}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr);align-items:center;gap:clamp(20px,4vw,56px);padding:clamp(32px,5vw,72px) max(5vw,16px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:clamp(20px,4vw,56px);padding:clamp(32px,5vw,72px) max(5vw,16px)}
+.hero .me{grid-column:2;grid-row:1;width:clamp(120px,15vw,190px);height:auto;border-radius:10px;border:4px solid var(--gold);align-self:center}
+@media(max-width:600px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.hero .me{grid-column:1;width:120px}}
 .hero h1{font-size:clamp(38px,5vw,56px);font-weight:600}
 .hero .role{font-size:clamp(18px,2vw,21px);margin:14px 0 18px;opacity:.92}
 .hero p{max-width:44em;margin:0 0 22px;opacity:.9}
@@ -45,11 +47,11 @@ nav .scroll a:hover,nav .scroll a:focus-visible{color:var(--ink)}
 .hero .pic figcaption{color:#4f5b5c;font-size:13px;margin-top:6px}
 .links{display:flex;flex-wrap:wrap;gap:10px}
 .links a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:22px;border:1.5px solid rgba(255,255,255,.55);text-decoration:none;font-weight:500;font-size:15px}
-.links a.main{background:var(--gold);border-color:var(--gold);color:#1a1400}
+.links a.main{background:var(--gold);border-color:var(--gold);color:#06222f}
 .links a:hover,.links a:focus-visible{border-color:#fff}
-@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
 </style>
 <header class="hero" id="about"><div class="wrap">
+<img class="me" src="photo.jpg" alt="Portrait of Satyabrat Behera" width="420" height="536">
 <div>
 <h1>Satyabrat Behera, Ph.D.</h1>
 <div class="role">Postdoctoral Research Associate, Department of Physics, UNIST, Ulsan, South Korea</div>
@@ -68,7 +70,7 @@ nav .scroll a:hover,nav .scroll a:focus-visible{color:var(--ink)}
 <style>
 .proj{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:center;padding-block:28px;border-top:1px solid var(--line)}
 .proj:first-of-type{border-top:0}
-.proj .tag{display:inline-block;font-size:16px;font-weight:700;color:#1a1400;background:var(--gold);border-radius:16px;padding:6px 14px;margin-bottom:12px}
+.proj .tag{display:inline-block;font-size:16px;font-weight:700;color:#06222f;background:var(--gold);border-radius:16px;padding:6px 14px;margin-bottom:12px}
 .proj h3{font-size:clamp(20px,2.2vw,26px);margin-bottom:12px}
 .proj ul{margin:0;padding-left:1.1em;color:var(--mut)}
 .proj li{margin:6px 0}
@@ -78,7 +80,7 @@ nav .scroll a:hover,nav .scroll a:focus-visible{color:var(--ink)}
 .noimg{background:var(--card);border-radius:12px;padding:22px}
 .noimg p{margin:0;color:var(--mut)}
 .fig img{width:100%;height:auto;background:#fff;border-radius:6px;padding:8px;margin-bottom:16px}
-.cover img{width:min(100%,320px);height:auto;border-radius:6px;box-shadow:0 10px 28px rgba(0,0,0,.25);margin-bottom:16px}
+.cover img{width:min(100%,320px);height:auto;margin-inline:auto;border-radius:6px;box-shadow:0 10px 28px rgba(0,0,0,.25);margin-bottom:16px}
 .noimg b{display:block;font-family:Arial,Helvetica,sans-serif;font-size:20px;color:var(--ink);margin-bottom:6px}
 @media(max-width:820px){.proj{grid-template-columns:minmax(0,1fr)}}
 </style>
@@ -90,8 +92,9 @@ nav .scroll a:hover,nav .scroll a:focus-visible{color:var(--ink)}
 <span class="tag">Current · Postdoc, 2026–</span>
 <h3>Decoupling classical and quantum nonlinear responses <i>via</i> electrostatic gating in van der Waals NbOCl₂ crystals</h3>
 <ul>
-<li>Voltage-dependent <b>second-harmonic generation (SHG)</b> and <b>spontaneous parametric down-conversion (SPDC)</b> measurements of few-layer NbOCl₂.</li>
-<li>Demonstrated electrical control of the SHG signal with a modulation depth of <b>about 90%</b>.</li>
+<li>Demonstrated electrical modulation of spontaneous parametric down-conversion (SPDC) in few-layer ferroelectric NbOCl₂ using a back-gated device architecture.</li>
+<li>Achieved reversible and reproducible SPDC intensity modulation of up to <b>48.8%</b> in an 18.5 nm-thick NbOCl₂ flake while maintaining spectral stability.</li>
+<li>Observed thickness-dependent electrical modulation of SPDC, highlighting the potential of NbOCl₂ for electrically reconfigurable quantum photonic devices.</li>
 </ul>
 </div>
 <figure><img src="nbocl2.jpg" alt="Gated NbOCl2/h-BN device under laser excitation emitting photon pairs (E_z = 0 and E_z ≠ 0), with a gate-voltage sweep map of emission versus photon energy and the coincidence-to-accidental ratio (CAR) versus gate voltage for 4 consecutive sweeps" width="1600" height="907" loading="lazy"><figcaption>Gate-tunable photon-pair emission from NbOCl₂: device schematic, emission versus gate voltage for NbOCl₂ (18.5 nm)/h-BN/Al₂O₃, and coincidence-to-accidental ratio (CAR) versus gate voltage for 4 consecutive sweeps</figcaption></figure>
@@ -132,10 +135,15 @@ nav .scroll a:hover,nav .scroll a:focus-visible{color:var(--ink)}
 .pubs ol{margin:0;padding:0;list-style:none;counter-reset:p}
 .pubs li{counter-increment:p;display:grid;grid-template-columns:2.2em minmax(0,1fr);gap:8px;padding:16px 0;border-top:1px solid var(--line)}
 .pubs li::before{content:counter(p);font-family:Arial,Helvetica,sans-serif;font-size:20px;color:var(--mut)}
-.pubs .t{font-weight:600;display:block;margin-bottom:4px}
+.pubs .t{font-weight:600;margin-bottom:4px;text-decoration:none}
+.pubs .t:hover,.pubs .t:focus-visible{text-decoration:underline}
+.pubs .doi{color:var(--teal);overflow-wrap:anywhere}
+:root[data-theme=dark] .pubs .doi{color:var(--gold)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .pubs .doi{color:var(--gold)}}
+.pubs li>div>.a{margin-top:4px}
 .pubs .a{color:var(--mut);font-size:15px}
 .pubs .j{font-size:15px}
-.pubs .f{display:inline-block;font-size:12px;font-weight:600;background:var(--gold);color:#1a1400;border-radius:10px;padding:1px 8px;margin-left:6px;vertical-align:2px}
+.pubs .f{display:inline-block;font-size:12px;font-weight:600;background:var(--gold);color:#06222f;border-radius:10px;padding:1px 8px;margin-left:6px;vertical-align:2px}
 .pubs h3{margin:28px 0 4px;font-size:18px}
 .pubs .note{font-size:14px;color:var(--mut);margin-top:12px}
 </style>
@@ -178,7 +186,7 @@ nav .scroll a:hover,nav .scroll a:focus-visible{color:var(--ink)}
 
 <style>
 .skills{background:var(--teal);color:#fff}
-.skills .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,40px)}
+.skills .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(28px,6vw,96px)}
 .skills h3{color:var(--gold);margin-bottom:10px}
 .skills ul{margin:0;padding-left:1.1em;opacity:.92}
 .skills li{margin:6px 0}
@@ -187,25 +195,25 @@ nav .scroll a:hover,nav .scroll a:focus-visible{color:var(--ink)}
 <section class="band skills" id="skills"><div class="wrap">
 <h2>Skills</h2>
 <div class="grid">
-<div><h3>Fabrication and electrical</h3><ul>
-<li>2D exfoliation (PDMS and gold-assisted) and deterministic transfer</li>
-<li>Electron-beam and photolithography</li>
-<li>Atomic layer deposition of dielectrics</li>
-<li>Wet and dry dielectric etching</li>
-<li>E-beam evaporation of metals</li>
+<div><h3>Fabrication and Electrical Characterization</h3><ul>
+<li>2D material exfoliation (PDMS- and gold-assisted) and deterministic transfer</li>
+<li>Electron-beam lithography and photolithography</li>
+<li>Atomic layer deposition (ALD) of dielectric materials</li>
+<li>Wet and dry etching</li>
+<li>Electron-beam evaporation of metals</li>
 <li>Gate-dependent electrical characterization</li>
 </ul></div>
-<div><h3>Optics and spectroscopy</h3><ul>
-<li>Photoluminescence and Raman spectroscopy</li>
-<li>Second-harmonic generation spectroscopy</li>
-<li>Second-order correlation (<i>g</i>⁽²⁾) measurements</li>
-<li>SPDC coincidence counting</li>
+<div><h3>Optics and Spectroscopy</h3><ul>
+<li>Photoluminescence (PL) and Raman spectroscopy</li>
+<li>Second-harmonic generation (SHG) spectroscopy</li>
+<li>Second-order photon correlation [<i>g</i><sup>(2)</sup>(τ)] measurements</li>
+<li>SPDC photon-pair coincidence measurements</li>
 </ul></div>
-<div><h3>Analysis and software</h3><ul>
+<div><h3>Simulation, Data Analysis, and Visualization</h3><ul>
 <li>COMSOL Multiphysics 6.1</li>
-<li>MATLAB, LabVIEW</li>
-<li>OriginPro, AutoCAD</li>
-<li>Scientific illustration and 3D figures (journal cover art)</li>
+<li>MATLAB and LabVIEW</li>
+<li>OriginPro and AutoCAD</li>
+<li>Scientific illustration and 3D visualization (including journal cover artwork)</li>
 </ul></div>
 </div>
 </div></section>
@@ -256,34 +264,34 @@ const me = 'Satyabrat Behera';
 const first = [
   {t:'Electrical Control of Single Photon Emitters in WSe₂ on a Si Nanopyramid Array with a Negligible Stark Effect',
    a:'Satyabrat Behera†, Jong Sung Moon†, Kirlie Iulius Figuera Michal, Jaesung Heo, Jaehyun Lee, Joon-Mo Yang, Je-Hyung Kim*, Seon Namgung*',
-   j:'Nano Letters 2026, 26, 6243–6250', f:'Front cover'},
+   j:'Nano Letters 2026, 26, 6243–6250', d:'10.1021/acs.nanolett.5c05425', f:'Front cover'},
   {t:'Active Surface-Enhanced Raman Scattering Platform Based on a 2D Material–Flexible Nanotip Array',
    a:'Y. B. Kim†, S. Behera†, D. Lee, S. Namgung, K.-D. Park, D.-S. Kim, B. Das*',
-   j:'Biosensors 2024, 14, 619'},
+   j:'Biosensors 2024, 14, 619', d:'10.3390/bios14120619'},
   {t:'Plasmon-enhanced photoluminescence beyond conventional strain engineering in monolayer MoS₂ [Invited]',
    a:'Sobhagyam Sharma†, Satyabrat Behera†, Joonyoung Kim, Arunkumar Alagurasu, Seon Namgung*, Hyeong Ryeol Park*',
-   j:'Optical Materials Express 2026, 16, 3880–3896', f:'Invited'}
+   j:'Optical Materials Express 2026, 16, 3880–3896', d:'10.1364/OME.614484', f:'Invited'}
 ];
 const co = [
   {t:'Reconfigurable second-harmonic generation via plasmonic nanoslits counteracting strain-induced suppression in monolayer MoS₂',
    a:'Sobhagyam Sharma, Satyabrat Behera, Byung Hee Son, Gangseon Ji, Daehwan Park, Arunkumar Alagurasu, Mahsa H. Moghaddam, Dai-Sik Kim, Seon Namgung, Yeong Hwan Ahn, Hyeong-Ryeol Park*',
-   j:'Science Advances 2026, 12, eaed4575'},
+   j:'Science Advances 2026, 12, eaed4575', d:'10.1126/sciadv.aed4575'},
   {t:'Epitaxial n-ZnO/MoS₂/p-GaN Heterostructure Light-Emitting Diodes',
    a:'Imasda Rahmatulloh, Daryll J. C. Dalayoan, Asad Ali, Soobeom Shin, Anh T. D. Nguyen, Taenam Kwon, Satyabrat Behera, Jaehyun Lee, Heekyeong Kim, Hu Young Jeong, Seon Namgung, Gyu-Chul Yi, Kunook Chung*',
-   j:'Nano Letters 2026, 26, 6278–6286'},
+   j:'Nano Letters 2026, 26, 6278–6286', d:'10.1021/acs.nanolett.5c06430'},
   {t:'Plasmonic nanogap grid arrays for tunable SERS enhancement and strain-induced shifts in 2D materials',
    a:'Cheng Chen, Sunghwan Kim, Satyabrat Behera, Hwanhee Kim, Seon Namgung, Hyeong-Ryeol Park*, Dukhyung Lee*',
-   j:'Optics Express 2025, 33, 41833–41844'},
+   j:'Optics Express 2025, 33, 41833–41844', d:'10.1364/OE.572012'},
   {t:'Large-Area Nanogap Platforms for Surface-Enhanced Raman Spectroscopy Toward Sensing Applications: Comparison Between Ag and Au',
    a:'A. Alagurasu, S. Behera, J.-M. Yang, D.-S. Kim, S. Namgung*',
-   j:'Biosensors 2025, 15, 369'},
+   j:'Biosensors 2025, 15, 369', d:'10.3390/bios15060369'},
   {t:'Nanoscale Etching of La₀.₇Sr₀.₃MnO₃ Without Etch Lag Using Chlorine Based Inductively Coupled Plasma',
    a:'Nimphy Sarkar, Jaewoo Han, Daryll Joseph Chavez Dalayoan, Satyabrat Behera, Sang-Hyuk Lee, Cheng Chen, Dai-Sik Kim, Changhee Sohn, Seon Namgung*',
-   j:'Electronic Materials Letters 2023, 19, 384–390'}
+   j:'Electronic Materials Letters 2023, 19, 384–390', d:'10.1007/s13391-022-00404-1'}
 ];
 const esc = s => s.replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const bold = a => esc(a).replace(/(Satyabrat Behera|S\. Behera)/g, '<b>$1</b>');
-const row = p => `<li><div><span class="t">${esc(p.t)}${p.f ? `<span class="f">${esc(p.f)}</span>` : ''}</span><div class="a">${bold(p.a)}</div><div class="j"><i>${esc(p.j)}</i></div></div></li>`;
+const row = p => `<li><div><a class="t" href="https://doi.org/${esc(p.d)}">${esc(p.t)}</a>${p.f ? `<span class="f">${esc(p.f)}</span>` : ''}<div class="a">${bold(p.a)}</div><div class="j"><i>${esc(p.j)}</i> · DOI: <a class="doi" href="https://doi.org/${esc(p.d)}">${esc(p.d)}</a></div></div></li>`;
 document.getElementById('first').innerHTML = first.map(row).join('');
 const coEl = document.getElementById('co');
 coEl.innerHTML = co.map(row).join('');
